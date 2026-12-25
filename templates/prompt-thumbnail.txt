@@ -1,0 +1,16 @@
+YouTube music playlist thumbnail, 1280x720, image and ALL text generated together in one image, no text overlay added later.
+Scene: {ADEGAN_BERBEDA_PER_VIDEO} — ultra detailed photorealistic, cinematic golden hour, creamy bokeh, shallow depth of field, light particles. Avoid surfaces with printed text (dashboards, packaging, signs).
+Top center, huge bold italic condensed title in 3 lines with thick drop shadow:
+line 1 "{KEYWORD_BARIS_1}" in bright yellow,
+line 2 "{KEYWORD_BARIS_2}" in white,
+line 3 "= {TAHUN} =" in white.
+Left side, left-aligned tracklist of 15 songs, small clean white text with shadow:
+01. {LAGU_01}
+02. {LAGU_02}
+... (sampai 15)
+Right side, right-aligned mirrored tracklist, format "Song Title.01" to ".15":
+{LAGU_16}.01
+{LAGU_17}.02
+... (sampai .15)
+Bottom center: small gold emblem "{INISIAL}" with script text "{NAMA_CHANNEL}".
+No platform logos, no extra text, every song title spelled exactly as written above.
