@@ -26,6 +26,18 @@ Contoh sebelum–sesudahnya ada di [`examples/faded-melody/`](examples/faded-mel
 | 6 | [Deskripsi & keyword channel](skills/06-deskripsi-keyword-channel/SKILL.md) | Deskripsi ≤1000, keyword ≤500 karakter |
 | 7 | [Terapkan & verifikasi di Studio](skills/07-terapkan-verifikasi-studio/SKILL.md) | Terpasang + terbukti live di publik |
 
+## Clone & install
+
+```bash
+git clone https://github.com/masjavas7/masjavas-channel-makeover.git
+cd masjavas-channel-makeover
+bash install.sh
+```
+
+`install.sh` menyiapkan Pillow untuk tools (venv lokal bila perlu) dan
+menguji tools-nya. Sesudah itu agent tinggal membaca `AGENTS.md` dan
+mengerjakan skill 01 sampai 07 berurutan.
+
 ## Untuk agent AI yang meng-clone repo ini
 
 1. Baca [`AGENTS.md`](AGENTS.md) dulu — aturan main dan urutan baca.
